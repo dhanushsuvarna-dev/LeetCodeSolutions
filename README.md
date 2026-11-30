@@ -80,6 +80,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | [1480-running-sum-of-1d-array](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1512-number-of-good-pairs](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1672-richest-customer-wealth) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -121,6 +122,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | [0443-string-compression](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0680-valid-palindrome-ii) |
 | [1108-defanging-an-ip-address](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
