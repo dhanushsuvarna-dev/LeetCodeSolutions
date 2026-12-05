@@ -59,6 +59,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | [0014-longest-common-prefix](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0073-set-matrix-zeroes](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -136,6 +137,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0268-missing-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -228,4 +230,8 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0014-longest-common-prefix) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
