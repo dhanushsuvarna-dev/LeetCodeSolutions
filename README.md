@@ -92,6 +92,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | [2574-left-and-right-sum-differences](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/2574-left-and-right-sum-differences) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2965-find-missing-and-repeated-values](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3903-smallest-stable-index-i](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/3903-smallest-stable-index-i) |
 ## Stack
 |  |
 | ------- |
@@ -211,6 +212,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | [1480-running-sum-of-1d-array](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/2574-left-and-right-sum-differences) |
+| [3903-smallest-stable-index-i](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/3903-smallest-stable-index-i) |
 ## Sliding Window
 |  |
 | ------- |
