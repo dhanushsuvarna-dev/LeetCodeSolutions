@@ -123,6 +123,7 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0443-string-compression](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0680-valid-palindrome-ii) |
@@ -194,9 +195,11 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0022-generate-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Greedy
 |  |
@@ -239,5 +242,6 @@ If you are also preparing for DSA, feel free to explore the solutions and approa
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/dhanushsuvarna-dev/LeetCodeSolutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
